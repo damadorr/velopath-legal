@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeloPath — Política de Privacidad y Términos de Uso</title>
+  <meta
+    name="description"
+    content="Política de Privacidad, Google Play Data Safety y Términos de Uso de VeloPath (Velocity-Based Training 100% On-Device)."
+  />
+  <style>
+    :root {
+      --bg-primary: #0b0f17;
+      --bg-surface: #151c28;
+      --border-subtle: #243044;
+      --accent-green: #00e676;
+      --accent-blue: #2979ff;
+      --accent-amber: #ffb300;
+      --text-primary: #f5f7fa;
+      --text-secondary: #9aa4b8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter,
+        Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+      line-height: 1.65;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+
+    header.hero {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 24px 22px;
+      margin-bottom: 22px;
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(0, 230, 118, 0.12);
+      border: 1px solid var(--accent-green);
+      color: var(--accent-green);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .updated {
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+
+    h1 {
+      margin: 6px 0 8px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+      color: var(--text-primary);
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    nav.toc a {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    nav.toc a:hover,
+    nav.toc a:focus-visible {
+      border-color: var(--accent-green);
+      color: var(--accent-green);
+      outline: none;
+    }
+
+    section.card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 16px;
+    }
+
+    section.card h2 {
+      margin: 0 0 10px;
+      font-size: 1.22rem;
+      color: var(--accent-green);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    section.card h3 {
+      margin: 16px 0 6px;
+      font-size: 1rem;
+      color: var(--text-primary);
+    }
+
+    p {
+      margin: 0 0 10px;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    ul {
+      margin: 6px 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      color: var(--text-primary);
+    }
+
+    .highlight-box {
+      background: var(--bg-primary);
+      border-left: 3px solid var(--accent-green);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin: 12px 0;
+      font-size: 0.93rem;
+      color: var(--text-primary);
+    }
+
+    .safety-box {
+      background: var(--bg-primary);
+      border-left: 3px solid var(--accent-amber);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin: 12px 0;
+      font-size: 0.93rem;
+      color: var(--text-primary);
+    }
+
+    .data-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .data-tile {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .data-tile h4 {
+      margin: 0 0 6px;
+      font-size: 0.95rem;
+      color: var(--text-primary);
+    }
+
+    a.inline-link {
+      color: var(--accent-green);
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      margin-top: 26px;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 16px 12px 40px;
+      }
+
+      header.hero,
+      section.card {
+        padding: 18px 16px;
+      }
+
+      h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="brand-row">
+        <span class="brand-pill">VeloPath · VBT Privacy-First</span>
+        <span class="updated">Última actualización / Last updated: 2026-12-05</span>
+      </div>
+      <h1>Política de Privacidad y Términos de Uso</h1>
+      <p class="subtitle">
+        VeloPath está diseñada bajo el principio <strong>Local-First &amp; Privacy by Design</strong>:
+        tus sensores, cámara y entrenamientos se procesan al 100% en tu dispositivo sin subir vídeos ni biometría bruta a servidores externos.
+      </p>
+      <nav class="toc" aria-label="Índice de secciones">
+        <a href="#controller">1. Responsable</a>
+        <a href="#on-device">2. Procesamiento On-Device</a>
+        <a href="#cloud">3. Nube Opt-In</a>
+        <a href="#velocoach">4. VeloCoach IA</a>
+        <a href="#gdpr-deletion">5. GDPR y Borrado Online</a>
+        <a href="#terms">6. Términos de Uso</a>
+        <a href="#contact">7. Contacto</a>
+      </nav>
+    </header>
+
+    <section id="controller" class="card">
+      <h2>1. Responsable e Identificación de VeloPath</h2>
+      <p>
+        <strong>VeloPath</strong> es una aplicación móvil de entrenamiento basado en la velocidad (Velocity-Based Training, VBT)
+        para iOS 16+ y Android 10+ que utiliza los sensores internos del teléfono (IMU y cámara 2D) sin requerir hardware externo.
+        El desarrollador y responsable del tratamiento de datos de VeloPath es <strong>David Madorrán López</strong>, con correo de contacto oficial
+        <a class="inline-link" href="mailto:info.velopath@gmail.com">info.velopath@gmail.com</a>.
+      </p>
+      <p>
+        <em>Controller Notice (EN):</em> VeloPath is developed and operated by <strong>David Madorrán López</strong> (data controller,
+        contact: <a class="inline-link" href="mailto:info.velopath@gmail.com">info.velopath@gmail.com</a>). VeloPath processes workout telemetry locally on your smartphone; optional cloud
+        leaderboard and AI coaching features only transmit minimized data when explicitly activated by you.
+      </p>
+    </section>
+
+    <section id="on-device" class="card">
+      <h2>2. Procesamiento 100% On-Device (Cámara, IMU y SQLite)</h2>
+      <p>
+        Todas las capacidades centrales de entrenamiento funcionan sin conexión a Internet (offline-first):
+      </p>
+      <div class="data-grid">
+        <div class="data-tile">
+          <h4>Cámara 2D (On-Device y Vídeo Local Opcional)</h4>
+          <p>
+            Los fotogramas de cámara se analizan en memoria RAM en tiempo real para seguir el recorrido de la barra o el cuerpo.
+            Si activas voluntariamente la grabación local para post-análisis (<code>set_videos/</code>), el vídeo permanece únicamente en tu dispositivo, puedes borrarlo en cualquier momento sin perder tus métricas y <strong>nunca se sube a servidores de VeloPath</strong>.
+          </p>
+        </div>
+        <div class="data-tile">
+          <h4>Sensores IMU (100 Hz) y Voz TTS</h4>
+          <p>
+            Las lecturas de acelerómetro y giroscopio se filtran en un Isolate local del dispositivo.
+            Los avisos de voz intra-serie utilizan exclusivamente el motor TTS nativo del sistema operativo.
+          </p>
+        </div>
+      </div>
+      <h3>Base de Datos Local SQLite (Drift)</h3>
+      <ul>
+        <li>Sesiones de entrenamiento, series, repeticiones, velocidad media/pico, ROM, GPE, LVP y e1RM.</li>
+        <li>Señales cinemáticas comprimidas a 50 Hz para inspección local en tu dispositivo.</li>
+        <li>Perfil antropométrico local opcional (nombre, peso corporal, altura, sexo biológico y perímetros corporales).</li>
+        <li>Puedes exportar en cualquier momento un respaldo completo en JSON desde <strong>Ajustes</strong>.</li>
+      </ul>
+    </section>
+
+    <section id="cloud" class="card">
+      <h2>3. Datos Opcionales en la Nube (Firebase Auth &amp; Firestore)</h2>
+      <p>
+        El Ranking Social y la comparativa con amigos son <strong>estrictamente Opt-In</strong> (desactivados por defecto).
+        Si no activas el interruptor en <em>Retos y Social</em>, VeloPath realiza <strong>0 llamadas</strong> a Firebase.
+      </p>
+      <ul>
+        <li><strong>Autenticación (Firebase Auth):</strong> identificador anónimo o cuenta de correo vinculada opcionalmente para conservar tu alias entre dispositivos.</li>
+        <li><strong>Ranking Público (<code>/leaderboards/{uid}</code>):</strong> alias pseudónimo, categoría discreta de peso (ej. <code>-85 kg</code> o <code>unlisted</code>, nunca tu peso exacto), sexo biológico opcional (<code>MALE</code>, <code>FEMALE</code>, <code>UNLISTED</code>), puntuaciones normalizadas (GPM, PI, nivel, racha, e1RM relativo) y puntuaciones musculares.</li>
+        <li><strong>Amigos Mutuos:</strong> conexiones bilaterales mediante códigos efímeros de 24 h sin exposición pública de listas de contactos ni correos.</li>
+        <li><strong>Avatar Local:</strong> si seleccionas un avatar, se comprime en el propio teléfono (<code>&lt;= 256x256 px</code>, <code>&lt; 150 KB</code>) y se guarda localmente cifrado sin subir imágenes a Cloud Storage ni al documento público del ranking.</li>
+      </ul>
+    </section>
+
+    <section id="velocoach" class="card">
+      <h2>4. VeloCoach IA (Cascada Multi-Proveedor Gestionada)</h2>
+      <p>
+        VeloCoach no requiere que configures ni aportes ninguna clave API personal:
+      </p>
+      <ul>
+        <li><strong>Plan Free (100% local · 0 €):</strong> las respuestas e insights se generan íntegramente en el dispositivo mediante un motor determinista offline, sin enviar datos a la nube.</li>
+        <li><strong>Planes Silver / Gold y Early Access:</strong> solo cuando envías una consulta, se transmite bajo demanda un resumen JSON compacto (<code>&lt;= 1.500</code> caracteres, sin repeticiones crudas, telemetría de 50 Hz ni datos personales identificativos) a través del proxy gestionado de VeloPath hacia proveedores de IA (OpenRouter / Groq), con respaldo automático al motor local offline si no hay conexión.</li>
+        <li>Existen cuotas diarias por plan para garantizar la sostenibilidad del servicio.</li>
+      </ul>
+    </section>
+
+    <section id="gdpr-deletion" class="card">
+      <h2>5. Derechos GDPR, Google Play Data Safety y Eliminación de Cuenta Online</h2>
+      <p>
+        De acuerdo con el Reglamento General de Protección de Datos (RGPD / GDPR) y las directrices de <strong>Google Play Data Safety</strong>:
+      </p>
+      <ul>
+        <li><strong>Minimización y Control:</strong> nunca recopilamos tu ubicación GPS, contactos, micrófono ni grabaciones de vídeo.</li>
+        <li><strong>Acceso y Portabilidad:</strong> puedes exportar todos tus entrenamientos locales en formato JSON desde <em>Ajustes &gt; Respaldo Local</em>.</li>
+        <li><strong>Eliminación de Cuenta y Datos Online (In-App):</strong> desde <strong>Ajustes &gt; Legal y Privacidad &gt; Eliminar cuenta y datos online</strong> puedes purgar de inmediato:
+          <ul>
+            <li>Tu documento público en <code>/leaderboards/{uid}</code>.</li>
+            <li>Tus preferencias privadas en nube, conexiones de amigos (incluidas aristas recíprocas) y códigos de invitación activos.</li>
+            <li>Tu caché local cloud y tu cuenta de Firebase Authentication.</li>
+          </ul>
+        </li>
+      </ul>
+      <div class="highlight-box">
+        <strong>Garantía de preservación local:</strong> Al ejecutar <em>"Eliminar cuenta y datos online"</em>,
+        <strong>tus entrenamientos, series, métricas y récords guardados en tu dispositivo (SQLite) NO se borrarán</strong>.
+      </div>
+    </section>
+
+    <section id="terms" class="card">
+      <h2>6. Términos de Uso (Terms of Use)</h2>
+      <p>
+        Al descargar o utilizar VeloPath aceptas las siguientes condiciones de uso:
+      </p>
+      <ul>
+        <li><strong>Propósito deportivo e informativo:</strong> las métricas biomecánicas (velocidad, ROM, e1RM, eRIR, GPE, ACWR) y las sugerencias de VeloCoach tienen fines informativos y de entrenamiento deportivo. No constituyen asesoramiento médico ni sustituyen la valoración de profesionales sanitarios o entrenadores cualificados.</li>
+        <li><strong>Seguridad física en el gimnasio:</strong> cuando utilices VeloPath en ejercicios con barra libre (<code>BARBELL</code>), se recomienda el modo <strong>Cámara</strong> sobre trípode estable para proteger tu smartphone frente a posibles impactos de discos o soportes. El uso del modo IMU sobre barra queda bajo tu responsabilidad tras aceptar el aviso de seguridad.</li>
+        <li><strong>Early Access y Suscripciones VeloPath (Free / Silver / Gold):</strong> durante la fase <em>Early Access Pionero</em> las funciones de pago pueden ofrecerse de forma gratuita. Al habilitarse los planes de suscripción (<strong>Silver</strong> y <strong>Gold</strong> en modalidad mensual o anual, con posible prueba gratuita en el plan anual), la facturación, renovaciones y cancelaciones se gestionarán exclusivamente a través de Google Play Store o Apple App Store según sus condiciones vigentes.</li>
+        <li><strong>Uso aceptable del Ranking Social:</strong> queda prohibido utilizar alias ofensivos o manipular de forma fraudulenta las métricas enviadas al ranking público. VeloPath puede revocar entradas que infrinjan estas normas.</li>
+      </ul>
+      <div class="safety-box">
+        <strong>Descargo de responsabilidad:</strong> entrena siempre dentro de tus límites técnicos y utiliza topes de seguridad físicos en rack o jaula cuando trabajes con cargas submáximas o máximas.
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>7. Contacto / Contact</h2>
+      <p>
+        Para cualquier consulta sobre privacidad, ejercicio de derechos GDPR o soporte técnico de VeloPath:
+      </p>
+      <ul>
+        <li><strong>Responsable / Developer:</strong> David Madorrán López</li>
+        <li><strong>Canal de soporte y privacidad:</strong> <a class="inline-link" href="mailto:info.velopath@gmail.com">info.velopath@gmail.com</a></li>
+        <li><strong>URL canónica de esta política:</strong> <a class="inline-link" href="https://damadorr.github.io/velopath-legal/">https://damadorr.github.io/velopath-legal/</a></li>
+        <li><strong>Términos de Uso directos:</strong> <a class="inline-link" href="https://damadorr.github.io/velopath-legal/#terms">https://damadorr.github.io/velopath-legal/#terms</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      © 2026 David Madorrán López · VeloPath · Velocity-Based Training Mobile App · Privacy-First On-Device Biomechanics
+    </footer>
+  </main>
+</body>
+</html>
