@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Planes y Precios — VeloPath (Free · Silver · Gold)</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #151c28;
+      --surface-alt: #101622;
+      --border: #243044;
+      --text: #e8eef7;
+      --muted: #98a6be;
+      --green: #00e676;
+      --green-soft: rgba(0, 230, 118, 0.14);
+      --blue: #40c4ff;
+      --blue-soft: rgba(64, 196, 255, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top right, #162235 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 28px 16px 56px;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 26px;
+      margin-bottom: 20px;
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--green-soft);
+      color: var(--green);
+      border: 1px solid rgba(0, 230, 118, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.98rem;
+      max-width: 720px;
+    }
+
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    nav.toc a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+    }
+
+    nav.toc a:hover {
+      border-color: var(--green);
+      color: var(--green);
+    }
+
+    .ea-banner {
+      background: var(--green-soft);
+      border: 1px solid rgba(0, 230, 118, 0.4);
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-bottom: 20px;
+      font-size: 0.92rem;
+    }
+
+    .ea-banner strong {
+      color: var(--green);
+    }
+
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .plan-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .plan-card.silver {
+      border-color: rgba(64, 196, 255, 0.45);
+    }
+
+    .plan-card.gold {
+      border-color: rgba(0, 230, 118, 0.55);
+      box-shadow: 0 0 0 1px rgba(0, 230, 118, 0.16);
+    }
+
+    .plan-name {
+      font-size: 1.12rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .plan-card.free .plan-name { color: var(--text); }
+    .plan-card.silver .plan-name { color: var(--blue); }
+    .plan-card.gold .plan-name { color: var(--green); }
+
+    .badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .badge-blue {
+      background: var(--blue-soft);
+      color: var(--blue);
+      border: 1px solid rgba(64, 196, 255, 0.35);
+    }
+
+    .badge-green {
+      background: var(--green-soft);
+      color: var(--green);
+      border: 1px solid rgba(0, 230, 118, 0.4);
+    }
+
+    .price-main {
+      font-size: 1.9rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+    }
+
+    .price-main span {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .price-annual {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .plan-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 20px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 520px;
+      font-size: 0.9rem;
+    }
+
+    thead th {
+      text-align: center;
+      padding: 12px 10px;
+      background: var(--surface-alt);
+      border-bottom: 2px solid var(--border);
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    thead th:first-child {
+      text-align: left;
+      color: var(--muted);
+      width: 44%;
+    }
+
+    thead th.col-free { color: var(--text); }
+    thead th.col-silver { color: var(--blue); }
+    thead th.col-gold { color: var(--green); }
+
+    tbody td {
+      padding: 11px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+
+    tbody tr:nth-child(even) {
+      background: rgba(16, 22, 34, 0.55);
+    }
+
+    tbody td:first-child {
+      text-align: left;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .check-silver {
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+
+    .check-gold {
+      color: var(--green);
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+
+    .dash {
+      color: var(--muted);
+      opacity: 0.55;
+    }
+
+    .val-strong {
+      font-weight: 700;
+    }
+
+    .val-green {
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .val-blue {
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    ul.notes {
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: grid;
+      gap: 6px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 24px;
+    }
+
+    footer a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    @media (max-width: 720px) {
+      .plans-grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 1.48rem;
+      }
+
+      header.hero,
+      section.card {
+        padding: 18px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="brand-row">
+        <span class="brand-pill">VeloPath · Planes y Precios</span>
+        <span class="updated">Actualizado: 2026-12-29</span>
+      </div>
+      <h1>Elige el plan ideal para tu entrenamiento VBT</h1>
+      <p class="subtitle">
+        Empieza gratis con tracking local en tu dispositivo y escala cuando necesites análisis biomecánico completo,
+        VeloCoach IA en la nube o gestión de atletas como entrenador.
+      </p>
+      <nav class="toc" aria-label="Navegación">
+        <a href="#tabla-comparativa">Comparativa de planes</a>
+        <a href="../">Política de Privacidad</a>
+        <a href="../#terms">Términos de Uso</a>
+      </nav>
+    </header>
+
+    <div class="ea-banner">
+      <strong>Early Access Pionero activo:</strong> todas las funciones de <strong>Silver</strong> y <strong>Gold</strong> están desbloqueadas gratis por tiempo limitado mientras preparamos el lanzamiento en tiendas.
+    </div>
+
+    <div class="plans-grid">
+      <div class="plan-card free">
+        <div class="plan-name">
+          <span>Free</span>
+        </div>
+        <div class="price-main">0,00 € <span>/ mes</span></div>
+        <div class="price-annual">Gratis para siempre · Sin tarjeta</div>
+        <p class="plan-desc">Ideal para probar VeloPath con métricas base y motor de coaching local offline.</p>
+      </div>
+
+      <div class="plan-card silver">
+        <div class="plan-name">
+          <span>Silver</span>
+          <span class="badge badge-blue">-50% anual</span>
+        </div>
+        <div class="price-main">1,99 € <span>/ mes</span></div>
+        <div class="price-annual">o 11,99 € / año (7 días de prueba gratis)</div>
+        <p class="plan-desc">Para atletas que quieren tracking ilimitado, potencia, VL%, GPE, reanálisis y VeloCoach IA cloud.</p>
+      </div>
+
+      <div class="plan-card gold">
+        <div class="plan-name">
+          <span>Gold</span>
+          <span class="badge badge-green">Coach · -50% anual</span>
+        </div>
+        <div class="price-main">4,99 € <span>/ mes</span></div>
+        <div class="price-annual">o 29,99 € / año (-50% ahorro)</div>
+        <p class="plan-desc">Todo lo de Silver + vídeo de alta precisión, sticking points avanzados y gestión de hasta 20 atletas.</p>
+      </div>
+    </div>
+
+    <section id="tabla-comparativa" class="card">
+      <h2>Comparativa completa de funciones</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Característica</th>
+              <th class="col-free">Free</th>
+              <th class="col-silver">Silver</th>
+              <th class="col-gold">Gold</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Precio mensual</td>
+              <td class="val-strong">0,00 €</td>
+              <td class="val-blue">1,99 €</td>
+              <td class="val-green">4,99 €</td>
+            </tr>
+            <tr>
+              <td>Precio anual (-50%)</td>
+              <td class="val-strong">0,00 €</td>
+              <td class="val-blue">11,99 €</td>
+              <td class="val-green">29,99 €</td>
+            </tr>
+            <tr>
+              <td>Series trackeadas por semana</td>
+              <td>15</td>
+              <td class="val-blue">Ilimitadas</td>
+              <td class="val-green">Ilimitadas</td>
+            </tr>
+            <tr>
+              <td>Historial visible</td>
+              <td>14 días / 10 sesiones</td>
+              <td class="val-blue">Ilimitado</td>
+              <td class="val-green">Ilimitado</td>
+            </tr>
+            <tr>
+              <td>Potencia, Fuerza, VL% y GPE</td>
+              <td class="dash">—</td>
+              <td class="check-silver" aria-label="Incluido">✓</td>
+              <td class="check-gold" aria-label="Incluido">✓</td>
+            </tr>
+            <tr>
+              <td>Reanálisis de serie (polea y carga)</td>
+              <td class="dash">—</td>
+              <td class="check-silver" aria-label="Incluido">✓</td>
+              <td class="check-gold" aria-label="Incluido">✓</td>
+            </tr>
+            <tr>
+              <td>Filtros avanzados de ranking</td>
+              <td class="dash">—</td>
+              <td class="check-silver" aria-label="Incluido">✓</td>
+              <td class="check-gold" aria-label="Incluido">✓</td>
+            </tr>
+            <tr>
+              <td>VeloCoach IA</td>
+              <td>Local offline (0 €)</td>
+              <td class="val-blue">15 / día (nube)</td>
+              <td class="val-green">30 / día (nube)</td>
+            </tr>
+            <tr>
+              <td>Post-análisis de vídeo alta precisión</td>
+              <td class="dash">—</td>
+              <td class="dash">—</td>
+              <td class="check-gold" aria-label="Incluido">✓</td>
+            </tr>
+            <tr>
+              <td>Detección avanzada de sticking points</td>
+              <td class="dash">—</td>
+              <td class="dash">—</td>
+              <td class="check-gold" aria-label="Incluido">✓</td>
+            </tr>
+            <tr>
+              <td>Subida de vídeo externo (ej. WhatsApp)</td>
+              <td class="dash">—</td>
+              <td class="dash">—</td>
+              <td class="check-gold" aria-label="Incluido">✓</td>
+            </tr>
+            <tr>
+              <td>Atletas gestionados (Panel Entrenador)</td>
+              <td>1</td>
+              <td>3</td>
+              <td class="val-green">20</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Condiciones importantes</h2>
+      <ul class="notes">
+        <li><strong>Sin opción Lifetime:</strong> VeloPath ofrece únicamente suscripciones mensuales o anuales gestionadas de forma segura por Google Play Store y Apple App Store.</li>
+        <li><strong>Independencia estricta de cuentas:</strong> cada usuario (atleta o entrenador) disfruta exclusivamente de las funciones de su propio plan; nadie hereda límites ajenos ni pierde las funciones que sí paga.</li>
+        <li><strong>Zero-BYOK y privacidad:</strong> no necesitas configurar claves API personales. El plan Free funciona 100% en local y los planes Silver/Gold envían solo resúmenes compactos bajo demanda.</li>
+        <li><strong>Cancelación flexible:</strong> podrás cancelar o cambiar de plan en cualquier momento desde los ajustes de suscripción de tu tienda.</li>
+      </ul>
+    </section>
+
+    <footer>
+      © 2026 David Madorrán López · VeloPath ·
+      <a href="../">Política de Privacidad</a> ·
+      <a href="../#terms">Términos de Uso</a> ·
+      <a href="mailto:info.velopath@gmail.com">info.velopath@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
