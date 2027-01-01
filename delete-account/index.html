@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eliminación de Cuenta y Datos — VeloPath</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #151c28;
+      --surface-alt: #101622;
+      --border: #243044;
+      --text: #e8eef7;
+      --muted: #98a6be;
+      --green: #00e676;
+      --green-soft: rgba(0, 230, 118, 0.14);
+      --amber: #ffb300;
+      --amber-soft: rgba(255, 179, 0, 0.14);
+      --red: #ff5252;
+      --red-soft: rgba(255, 82, 82, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top right, #162235 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 28px 16px 56px;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    header.hero, section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 22px;
+      margin-bottom: 18px;
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--green-soft);
+      color: var(--green);
+      border: 1px solid rgba(0, 230, 118, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    p + p, ul, ol {
+      margin-top: 10px;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    nav.toc a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+    }
+
+    nav.toc a:hover {
+      border-color: var(--green);
+      color: var(--green);
+    }
+
+    .callout {
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 0.9rem;
+    }
+
+    .callout-amber {
+      background: var(--amber-soft);
+      border: 1px solid rgba(255, 179, 0, 0.45);
+      color: var(--text);
+    }
+
+    .callout-red {
+      background: var(--red-soft);
+      border: 1px solid rgba(255, 82, 82, 0.45);
+      color: var(--text);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.88rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--text);
+      font-weight: 700;
+      background: var(--surface-alt);
+    }
+
+    td {
+      color: var(--muted);
+    }
+
+    a.inline-link {
+      color: var(--green);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="brand-row">
+        <span class="brand-pill">VeloPath · RGPD / Google Play</span>
+        <span class="updated">Última actualización / Last updated: 2027-01-01</span>
+      </div>
+      <h1>Eliminación de Cuenta y Datos</h1>
+      <p>
+        En <strong>VeloPath</strong> puedes ejercer tu derecho de supresión (derecho al olvido) en cualquier momento, tanto directamente desde la aplicación como por correo electrónico.
+      </p>
+      <p>
+        <strong>English:</strong> You can permanently delete your VeloPath account and associated data at any time from inside the app or by emailing our support team.
+      </p>
+      <nav class="toc">
+        <a href="https://damadorr.github.io/velopath-legal/">Política de Privacidad</a>
+        <a href="https://damadorr.github.io/velopath-legal/plans/">Planes y Precios</a>
+        <a href="https://damadorr.github.io/velopath-legal/#terms">Términos de Uso</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h2>1. Cómo eliminar tu cuenta desde la app (inmediato)</h2>
+      <ol>
+        <li>Abre <strong>VeloPath</strong> y ve a <strong>Ajustes</strong> (icono de engranaje).</li>
+        <li>Desplázate hasta <strong>Cuenta Online y Privacidad</strong> y pulsa <strong>Eliminar cuenta y datos online</strong>.</li>
+        <li>Opcionalmente marca <strong>«Borrar también todos mis datos locales de este dispositivo»</strong> si deseas eliminar también tu historial local, tests de Readiness, mediciones, rutinas, perfil y vídeos.</li>
+        <li>Confirma la eliminación. Si tu sesión lleva mucho tiempo abierta, Firebase te pedirá volver a iniciar sesión por seguridad antes de borrar la credencial.</li>
+      </ol>
+      <p>
+        Para borrar únicamente datos locales sin eliminar tu cuenta en la nube, usa <strong>Ajustes → Zona de peligro → Reiniciar datos locales</strong> (selección por casillas) o <strong>Restablecer app de fábrica</strong>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Solicitud de eliminación por correo electrónico</h2>
+      <p>
+        Si ya no tienes acceso a la app o prefieres solicitar la eliminación manualmente, escríbenos desde el correo asociado a tu cuenta a:
+        <a class="inline-link" href="mailto:info.velopath@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20VeloPath">info.velopath@gmail.com</a>
+      </p>
+      <ul>
+        <li><strong>Asunto:</strong> «Solicitud de eliminación de cuenta VeloPath».</li>
+        <li><strong>Incluye:</strong> el correo electrónico o <code>@usuario</code> de tu cuenta.</li>
+        <li><strong>Plazo máximo:</strong> eliminaremos tu cuenta y todos tus datos en la nube en un plazo máximo de <strong>30 días</strong> (habitualmente mucho antes) y te enviaremos confirmación.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Qué datos se eliminan y qué se conserva</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Categoría</th>
+            <th>Datos incluidos</th>
+            <th>Acción al borrar</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Cuenta y Autenticación</strong></td>
+            <td>Credencial de Firebase Auth (UID, correo, sesión anónima).</td>
+            <td>Eliminados de forma permanente.</td>
+          </tr>
+          <tr>
+            <td><strong>Perfil e Identidad (Cloud)</strong></td>
+            <td><code>/user_profiles/{uid}</code> y reserva de <code>/usernames/{usernameLower}</code>.</td>
+            <td>Eliminados; el <code>@usuario</code> queda liberado.</td>
+          </tr>
+          <tr>
+            <td><strong>Rankings y Social (Cloud)</strong></td>
+            <td><code>/leaderboards/{uid}</code>, preferencias privadas, amistades mutuas y códigos de invitación.</td>
+            <td>Eliminados de forma permanente.</td>
+          </tr>
+          <tr>
+            <td><strong>Entrenador / Atleta (Cloud)</strong></td>
+            <td><code>/link_requests</code>, <code>/coach_links</code> y <code>/coach_feedback</code> en los que participas.</td>
+            <td>Eliminados de forma permanente.</td>
+          </tr>
+          <tr>
+            <td><strong>Datos locales del móvil</strong></td>
+            <td>Sesiones, series, reps, vídeos (<code>set_videos/</code>), reels, tests CMJ/HRV (Readiness), mediciones corporales, chats de VeloCoach, calibraciones de gimnasio, cola de sincronización, plantillas y perfil local.</td>
+            <td>Eliminados si marcas la casilla opcional o ejecutas <em>Restablecer app de fábrica</em> / desinstalas la app.</td>
+          </tr>
+          <tr>
+            <td><strong>Facturación y suscripciones</strong></td>
+            <td>Historial de pagos y elegibilidad de prueba gratuita de 7 días.</td>
+            <td>Gestionados exclusivamente por <strong>Google Play</strong> / <strong>Apple App Store</strong> (no almacenamos datos bancarios ni reseteamos pruebas gratuitas de tienda).</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout callout-amber">
+        <strong>Importante sobre suscripciones activas / Subscriptions notice:</strong><br />
+        Eliminar tu cuenta de VeloPath <strong>no cancela automáticamente</strong> una suscripción activa en Google Play o App Store. Para evitar renovaciones, cancélala desde <em>Google Play → Pagos y suscripciones</em> o <em>Ajustes de Apple → Suscripciones</em>.
+      </div>
+
+      <div class="callout callout-red">
+        <strong>Elegibilidad de prueba gratuita (7 días):</strong> La prueba gratuita del plan anual está gestionada exclusivamente por Google Play / App Store por cuenta de tienda, por lo que eliminar y volver a crear una cuenta en VeloPath no reinicia la elegibilidad de prueba gratuita.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>4. English Summary (Google Play Account Deletion)</h2>
+      <p>
+        To delete your VeloPath account directly in the app, open <strong>Settings → Online Account &amp; Privacy → Delete online account &amp; data</strong> (optionally checking <em>Also erase all local data on this device</em>). To request manual deletion, email
+        <a class="inline-link" href="mailto:info.velopath@gmail.com?subject=VeloPath%20Account%20Deletion%20Request">info.velopath@gmail.com</a>
+        from your registered email address. All cloud account records (Firebase Auth, profile, unique username, leaderboards, friends, invite codes, link requests, coach links, and coach feedback) are permanently erased within <strong>30 days</strong>. Active subscriptions and 7-day free-trial eligibility are managed solely by Google Play / Apple App Store and must be canceled in the store if desired.
+      </p>
+    </section>
+
+    <footer>
+      VeloPath · Contacto: <a class="inline-link" href="mailto:info.velopath@gmail.com">info.velopath@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
